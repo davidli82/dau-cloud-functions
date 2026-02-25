@@ -1,0 +1,11 @@
+[project]
+name = "dau-cloud-functions"
+version = "0.1.0"
+description = "In-memory Daily Active Users (DAU) cloud-function style service"
+requires-python = ">=3.10"
+readme = "README.md"
+license = {text = "MIT"}
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
